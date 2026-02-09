@@ -1,0 +1,15 @@
+# Ignore the Virtual Environment
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore large NASA Data files (Users should download these themselves)
+kernels/
+*.bsp
+*.tls
+
+# Ignore VS Code / Editor settings
+.vscode/
+.idea/
